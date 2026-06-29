@@ -1,0 +1,58 @@
+<main class="auth-shell">
+  <section class="auth-frame">
+    <aside class="auth-side">
+      <a class="side-logo" routerLink="/" aria-label="Caf&eacute;Finance">
+        <img src="/cafefinance-login-cup-transparent.png" alt="" />
+        <strong>Caf&eacute;Finance</strong>
+      </a>
+
+      <div class="side-copy">
+        <span>Seu dinheiro no ponto certo.</span>
+        <h1>Organize seu dinheiro com a calma de um bom caf&eacute;.</h1>
+        <p>Cadastre receitas, despesas, parcelas e metas em um painel simples para acompanhar seu m&ecirc;s com mais clareza.</p>
+      </div>
+    </aside>
+
+    <section class="auth-panel">
+      <form class="login-card" [formGroup]="loginForm" (ngSubmit)="entrar()">
+        <img class="card-mark" src="/cafefinance-login-cup-transparent.png" alt="" />
+        <h2>Entrar na conta</h2>
+        <p class="form-copy">Acesse sua conta para continuar cuidando das suas finan&ccedil;as.</p>
+        <div class="title-divider" aria-hidden="true"><span></span></div>
+
+        <label>
+          <span>E-mail</span>
+          <div class="input-shell">
+            <b aria-hidden="true">&#9993;</b>
+            <input type="email" formControlName="email" placeholder="seu@email.com" />
+          </div>
+        </label>
+
+        <label>
+          <span>Senha</span>
+          <div class="input-shell">
+            <b aria-hidden="true">&#128274;</b>
+            <input type="password" formControlName="password" placeholder="Digite sua senha" />
+          </div>
+        </label>
+
+        <p class="feedback-message" role="alert" *ngIf="mensagem">{{ mensagem }}</p>
+
+        <div class="form-options">
+          <label class="remember-option">
+            <input type="checkbox" />
+            <span>Lembrar acesso</span>
+          </label>
+        </div>
+
+        <button class="primary-action" type="submit" [disabled]="carregando">
+          {{ carregando ? 'Entrando...' : 'Entrar' }}
+        </button>
+
+        <div class="form-separator" aria-hidden="true"><span></span></div>
+        <p class="signup-callout">Ainda n&atilde;o tem cadastro?</p>
+        <a class="create-link" routerLink="/cadastro">Criar conta <span aria-hidden="true">&#8250;</span></a>
+      </form>
+    </section>
+  </section>
+</main>

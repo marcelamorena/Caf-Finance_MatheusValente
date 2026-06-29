@@ -1,0 +1,27 @@
+# Node / Angular
+node_modules/
+dist/
+.angular/
+coverage/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.history/
+
+# Generated visual drafts not used by the selected layout
+barista-cafe-preview.png
+coffee-beans-bg.png
+favicon-preview-*.png
+prints/
+scripts/capture-screenshots.cjs
